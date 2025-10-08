@@ -33,8 +33,8 @@ function getHumanChoice() {
 // define function to play a game of 5 rounds
 function playGame() {
     // create two variables to store and keep track of user and computer score
-    humanScore = 0;
-    computerScore = 0;
+    let humanScore = 0;
+    let computerScore = 0;
     
     // define function to play the game (1 round)
     // include 2 parameters with results from humanchoice and computerchoice functions
@@ -101,5 +101,5 @@ function playGame() {
     }
 }
 
-playGame()
+playGame();
 

@@ -21,6 +21,7 @@ function getComputerChoice() {
 
 let humanScore = 0;
 let computerScore = 0;
+let clickCount = 0;
 
 function playRound(humanChoice, computerChoice) {
 
@@ -86,14 +87,15 @@ function clearTheme() {
 }
 
 function helpAppear() {
-    let clickCount = 0;
-    clickcount++;
+    clickCount++;
     if (clickCount === 1) {
         help.classList.toggle("help");
-        helpText.textContent = "help section";
+        helpText.textContent = "The ancient forces of Fire, Water, and Earth rise once more!\nLegends say their endless struggle decides the balance of the world.\n\nFire scorches Earth.\nWater extinguishes Fire.\nEarth absorbs Water.\n\nChoose your element and enter the arena!\nClick Fire, Water, or Earth to attack.\nThe first to reach 5 victories is the winner!";
+        helpTitle.textContent = "How To Play";
     } else {
         help.classList.toggle("help");
         helpText.textContent = "";
+        helpTitle.textContent = "";
         clickCount = 0; 
     }
 }
@@ -114,6 +116,7 @@ const para = document.createElement("p");
 const playerScore = document.createElement("p");
 const compScore = document.createElement("p");
 const helpText = document.createElement("p");
+const helpTitle = document.createElement("h2");
 
 chooseFire.id = "fireButton";
 chooseWater.id = "waterButton";
@@ -140,6 +143,7 @@ reset.appendChild(chooseHelp);
 scoreboard.appendChild(playerScore);
 scoreboard.appendChild(compScore);
 detail.appendChild(para);
+help.appendChild(helpTitle);
 help.appendChild(helpText);
 
 chooseFire.addEventListener("click", (e) => {

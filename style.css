@@ -34,8 +34,8 @@ h1 {
 }
 
 .header {
-    margin: 24px auto 12px auto;
-    padding: 12px 24px 12px 24px;
+    margin: 12px auto 12px auto;
+    padding: 24px 24px 12px 24px;
     background: linear-gradient(145deg, #222831, #393E46);
     color: #ffffff;
     border: 3px solid #444;
@@ -230,6 +230,11 @@ h1 {
 
 }
 
+.fireOn .help {
+    box-shadow: 0 0 10px #FF9632, 0 0 10px #FF1400;
+
+}
+
 .waterOn .header {
     box-shadow: 0 0 10px #00B4FF, 0 0 10px #00E0FF;
 }
@@ -245,6 +250,11 @@ h1 {
 .waterOn #helpButton {
     box-shadow: 0 0 10px #00B4FF, 0 0 10px #00E0FF;
 }
+
+.waterOn .help {
+    box-shadow: 0 0 10px #00B4FF, 0 0 10px #00E0FF;
+}
+
 
 .earthOn .header {
     box-shadow: 0 0 10px #28e948, 0 0 10px #115715;
@@ -266,12 +276,66 @@ h1 {
 
 }
 
+.earthOn .help {
+    box-shadow: 0 0 10px #28e948, 0 0 10px #115715;
+}
+
 .help {
+    flex-direction: column;
     margin: 24px auto 12px auto;
-    padding: 12px 24px 12px 24px;
+    width: 350px;
+    padding: 12px;
     background: linear-gradient(145deg, #222831, #393E46);
     color: #ffffff;
     border: 3px solid #444;
     border-radius: 12px;
     box-shadow: inset 0 0 10px #000, 0 0 15px #222; 
+    white-space: pre-line;
+    text-align: center;
+}
+
+.help h2 {
+    margin: 12px 0 0 0;
+}
+
+/* MEDIA QUERIES */
+
+@media only screen and (max-width: 600px) {
+    
+    .game, .help, .info, .reset {
+        width: auto;
+        margin-left: 12px;
+        margin-right: 12px;    
+    }
+
+    .game {
+        gap: 12px;
+        padding: 0;
+    }
+
+    #fireButton, #waterButton, #earthButton {
+        padding: 16px 25px;
+        font-size: 16px;
+        width: auto;
+    }
+
+    .info {
+        height: 100px;
+    }
+
+    .help {
+        margin-bottom: 24px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
 }
